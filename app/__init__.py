@@ -1,0 +1,2 @@
+"""Polymarket Scanner application package."""
+
